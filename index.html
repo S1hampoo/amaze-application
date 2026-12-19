@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>강준혁 · AMAZE 3D Lighting &amp; Environment Artist 지원서</title>
+<meta name="claude:search" content="A single-page job application for a 3D lighting and environment artist role at a VR concert company. Dark page with gradient headline, sticky section links, self-introduction, motivation, strengths cards and a tools list. Also called a cover letter or resume page.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<style>
+  :root{
+    --bg:#0b0b0f; --panel:#13131a; --line:#24242e; --text:#e9e9ee; --muted:#9a9aa8;
+    --accent:#8b7bff; --accent2:#45d1ff;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--text);
+    font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+    line-height:1.8;font-size:16.5px;word-break:keep-all;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:780px;margin:0 auto;padding:0 24px}
+  header{padding:96px 0 64px;border-bottom:1px solid var(--line);
+    background:radial-gradient(1200px 400px at 20% -10%, rgba(139,123,255,.18), transparent 60%),
+               radial-gradient(900px 360px at 90% 0%, rgba(69,209,255,.12), transparent 60%)}
+  .eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 18px}
+  h1{font-size:clamp(26px,4.4vw,38px);line-height:1.4;margin:0 0 28px;font-weight:700;letter-spacing:-.01em}
+  h1 .hl{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .who{display:flex;gap:10px 20px;flex-wrap:wrap;color:var(--muted);font-size:15px}
+  .who b{color:var(--text);font-weight:600}
+  nav{position:sticky;top:0;z-index:5;background:rgba(11,11,15,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;gap:22px;overflow-x:auto;padding-top:14px;padding-bottom:14px;font-size:14px}
+  nav a{color:var(--muted);text-decoration:none;white-space:nowrap}
+  nav a:hover{color:var(--text)}
+  section{padding:64px 0;border-bottom:1px solid var(--line)}
+  section:last-of-type{border-bottom:0}
+  h2{font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 6px;font-weight:600}
+  h3{font-size:24px;margin:0 0 28px;font-weight:700}
+  p{margin:0 0 1.2em}
+  blockquote{margin:28px 0;padding:18px 22px;border-left:3px solid var(--accent);background:var(--panel);border-radius:0 10px 10px 0;font-size:17.5px}
+  .strengths{display:grid;gap:16px;counter-reset:s}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px 24px 8px;position:relative}
+  .card h4{margin:0 0 10px;font-size:17.5px;display:flex;gap:12px;align-items:baseline}
+  .card h4::before{counter-increment:s;content:"0" counter(s);font-size:13px;color:var(--accent2);font-weight:600}
+  .tools{display:grid;gap:12px}
+  .tool{display:grid;grid-template-columns:180px 1fr;gap:16px;padding:16px 0;border-bottom:1px dashed var(--line)}
+  .tool:last-child{border-bottom:0}
+  .tool .k{color:var(--muted);font-size:14.5px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{font-size:13.5px;padding:4px 11px;border:1px solid var(--line);border-radius:999px;background:var(--panel)}
+  .chip.main{border-color:rgba(139,123,255,.55)}
+  .sub{color:var(--muted);font-size:13.5px;margin-top:8px}
+  footer{padding:40px 0 80px;color:var(--muted);font-size:13.5px}
+  @media (max-width:600px){.tool{grid-template-columns:1fr;gap:8px} header{padding:72px 0 48px}}
+  @media print{
+    :root{--bg:#fff;--panel:#f6f6f8;--line:#ddd;--text:#111;--muted:#555}
+    nav{display:none} header{background:none;padding:24px 0} section{padding:28px 0;break-inside:avoid-page}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <p class="eyebrow">AMAZE · 3D Lighting &amp; Environment Artist 지원서</p>
+    <h1>순수미술에서 무대로, 무대에서 공간으로.<br><span class="hl">관객의 경험을 설계하는 언리얼 3D 아티스트</span></h1>
+    <div class="who"><span><b>강준혁</b></span><span>Unreal Engine · Lighting · Environment · Realtime</span></div>
+  </div>
+</header>
+
+<nav><div class="wrap">
+  <a href="#intro">자기소개</a><a href="#motivation">지원 동기</a><a href="#strengths">나의 강점</a><a href="#tools">사용 프로그램</a>
+</div></nav>
+
+<main class="wrap">
+
+<section id="intro">
+  <h2>Introduction</h2>
+  <h3>자기소개</h3>
+  <p>저는 제주에서 순수미술을 지망하던 사람이었습니다. 언리얼 엔진을 독학하며 매체 작업을 이어가던 중 서울의 전자음악가들과 연결되었고, 그들의 공연 VJ로 엔터테인먼트 산업에 처음 들어왔습니다.</p>
+  <p>그 첫 공연에서 순수미술 씬에서는 한 번도 느끼지 못했던 장면을 보았습니다. 음악과 화면이 바뀔 때마다 관객이 반응하고, 그 반응이 다시 무대로 돌아오는, 관객과 창작자가 실제로 에너지를 주고받는 순간이었습니다.</p>
+  <blockquote>그때부터 제 작업의 질문은 “무엇을 보여줄까”에서 “관객이 무엇을 경험하게 할까”로 바뀌었습니다.</blockquote>
+  <p>이후 힙노시스테라피의 3D 비주얼 디자이너로 베를린 Reeperbahn 페스티벌, 보헤미안 페스티벌의 LED 무대영상과 영국 투어, 프리마베라 공연 VJing을 맡았고, 크리에이티브 스튜디오 칼라비카와 함께 코스모시, 비비업, 뉴비트 등 K-pop 아티스트의 리릭비디오와 3D 비주얼을 제작했습니다. 코스모시 「Breaking The Love」에서는 거대한 원기둥 무대를 중심으로 공간을 짓고 DMX 라이트 패턴을 모듈화해 시퀀서로 연출했고, 힙노시스테라피 「경기장」에서는 중앙 구조물과 DMX·레이저 조명을 단독으로 완성했습니다.</p>
+  <p>미디어아트 회사 에이플랜 컴퍼니에서는 테크니컬 디자이너로 일하며 무대 밖의 공간까지 다뤘습니다. 필리핀 A Museum 「BARI」에서는 관객을 눈으로 따라보는 호랑이를, 충주 사물놀이 공연에서는 정면과 바닥을 하나로 잇는 3D 공간을, 「세계의 겨울 여행」에서는 관객을 둘러싸는 4벽 파노라마 뉴욕을 만들었습니다. 매체와 형식은 달랐지만, 결국 모두 관객의 경험을 설계하는 일이었습니다.</p>
+  <p>AMAZE의 VR 콘서트는 제가 걸어온 길의 다음 지점이라고 생각합니다. 평면 LED와 벽면을 넘어, 관객을 무대 한가운데 세우고 아티스트와 눈을 맞추게 하는 공간. 그 공간의 배경과 빛을 만드는 일을 AMAZE와 함께 하고 싶습니다.</p>
+</section>
+
+<section id="motivation">
+  <h2>Motivation</h2>
+  <h3>지원 동기</h3>
+  <p>언리얼 엔진을 공부한 5년 동안, 저는 이 엔진의 잠재력에 매번 놀랐습니다. 제가 언리얼을 실제 현장에 쓰기 시작했을 때, 제가 있던 아티스트 씬에서는 언리얼로 비주얼을 만드는 사람을 거의 찾을 수 없었습니다. 공연 LED에 렌더링된 영상 대신 빌드한 실행 파일을 띄워 음악과 공연 흐름에 맞춰 실시간으로 조작하는 방식은 더더욱 없었습니다. 그 방식은 제 가장 큰 자랑이었고, 방법을 알려줘도 쉽게 따라오지 못하는 것을 보며 이 길이 제게 필연적이라고 생각했습니다.</p>
+  <p>그런데 이제 AI가 그때의 제 기술들을 너무나 쉽게 만들어내고 있습니다. 그걸 보며 한 단계 더 나아가야 한다고 느꼈습니다. 도구를 다루는 능력만으로는 더 이상 차별점이 될 수 없고, 그 도구로 관객에게 어떤 경험을 줄 것인지가 남는다고 생각합니다.</p>
+  <p>동시에 AI는 반대 방향의 가능성도 열어 주었습니다. 예전에는 VR이 멀게만 느껴졌습니다. 혼자서는 감당하기 어려운 규모의 공간과 에셋, 그리고 그것을 관객에게 전달하는 과정 모두가 그랬습니다. 하지만 AI로 에셋을 만들고 Blender와 언리얼로 고퀄화하는 파이프라인을 구축하면서, 관객을 완전히 둘러싸는 공간을 만들고 그들에게 닿게 하는 일이 이제는 제가 기술적으로 구현할 수 있는 영역이 되었다고 느낍니다.</p>
+  <p>AMAZE는 AI와 언리얼 기반 자체 툴로 VR 콘서트를 만들고, 그것을 전 세계 관객에게 실제로 도달시키고 있는 회사입니다. 제가 처음 공연장에서 목격한 관객과 아티스트 사이의 에너지를, 이제는 LED 한 면이 아니라 관객을 둘러싼 공간 전체로 만들고 싶습니다.</p>
+  <blockquote>그 다음 단계를 AMAZE에서 시작하고 싶습니다.</blockquote>
+</section>
+
+<section id="strengths">
+  <h2>Strengths</h2>
+  <h3>나의 강점</h3>
+  <div class="strengths">
+    <div class="card">
+      <h4>관객의 체험을 설계하는 사람입니다</h4>
+      <p>프리랜서로 전자음악 공연 VJ를 하던 시절부터 미디어아트 회사의 테크니컬 디자이너로 일하는 지금까지, 제 작업의 출발점은 항상 “관객이 무엇을 느끼게 할 것인가”였습니다. 화면 한 장을 넘어, 관객이 그 공간에서 무엇을 어떤 순서로 경험할지까지 설계하는 것이 제 강점입니다.</p>
+    </div>
+    <div class="card">
+      <h4>그 체험을 블루프린트로 직접 구현합니다</h4>
+      <p>공연에서는 실시간 VJ 시스템, 무대영상에서는 군중 스폰과 DMX 라이트 모듈화, 시퀀서 트리거 구조, 전시에서는 센서 좌표를 캐릭터 시선으로 잇는 인터랙션 로직을 만들었습니다. 연출 의도를 재사용 가능한 시스템으로 만들어 두기 때문에 짧은 기간에도 여러 버전을 빠르게 만들고 현장에서 바로 고칠 수 있습니다.</p>
+    </div>
+    <div class="card">
+      <h4>이것이 VR 콘서트 스테이지에서 그대로 쓰입니다</h4>
+      <p>VR 콘서트는 관객이 무대 한가운데 서는 매체라, 배경과 빛이 곧 관객의 체험이 됩니다.</p>
+    </div>
+  </div>
+</section>
+
+<section id="tools">
+  <h2>Tools</h2>
+  <h3>사용 프로그램</h3>
+  <div class="tools">
+    <div class="tool"><div class="k">에셋 제작</div><div>
+      <div class="chips"><span class="chip main">Blender</span><span class="chip">3ds Max</span></div>
+      <div class="sub">모델링, 리깅, 애니메이션, 시뮬레이션</div></div></div>
+    <div class="tool"><div class="k">씬 구성 · 라이팅 · 렌더</div><div>
+      <div class="chips"><span class="chip main">Unreal Engine</span></div>
+      <div class="sub">라이팅, 머티리얼, DMX, Blueprint, Niagara, Cloth·Groom, Sequencer, MRQ</div></div></div>
+    <div class="tool"><div class="k">편집 · 합성</div><div>
+      <div class="chips"><span class="chip">Premiere Pro</span><span class="chip">After Effects</span></div></div></div>
+    <div class="tool"><div class="k">실시간 공연 · 공간 연출</div><div>
+      <div class="chips"><span class="chip">TouchDesigner</span><span class="chip">MadMapper</span></div></div></div>
+    <div class="tool"><div class="k">AI 툴</div><div>
+      <div class="chips"><span class="chip">Higgsfield</span><span class="chip">Claude</span><span class="chip">AI 텍스처링</span></div></div></div>
+  </div>
+</section>
+
+</main>
+
+<footer><div class="wrap">© 강준혁 · AMAZE 3D Lighting &amp; Environment Artist 지원서</div></footer>
+</body>
+</html>
