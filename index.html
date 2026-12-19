@@ -52,16 +52,24 @@ blockquote{margin:26px 0;padding:16px 20px;background:var(--black);color:#fff;fo
 .card{background:var(--card);border:1.5px solid var(--ink);padding:20px 22px 6px}
 .card h4{margin:0 0 8px;font-size:18px;display:flex;gap:10px;align-items:baseline}
 .card h4::before{counter-increment:s;content:"0" counter(s);background:var(--black);color:var(--pink);font-size:13px;padding:1px 6px}
+.stack{margin:0 0 26px}.stack h4{display:inline-block;margin:0 0 10px;background:var(--black);color:var(--pink);font-size:17px;padding:2px 10px}
+.row{display:grid;grid-template-columns:230px minmax(0,1fr);gap:12px;align-items:center;padding:8px 0;border-bottom:1px dashed var(--line)}
+.row .k{font-weight:600;font-size:15px}
+.job{padding:0 0 22px;margin:0 0 22px;border-bottom:1px dashed var(--line)}.job:last-child{border-bottom:0;margin:0}
+.jh{display:flex;justify-content:space-between;gap:6px 16px;flex-wrap:wrap;align-items:baseline}
+.jh h4{margin:0;font-size:18px}.jh h4 span{font-weight:600}.jh h4 em{font-style:normal;font-weight:400;color:var(--muted);font-size:14px}
+.d{font-size:14px;font-weight:700;background:var(--black);color:var(--pink);padding:1px 8px}
+.job ul{margin:10px 0 0;padding-left:1.1em}.job li{margin:2px 0}
 .tools{display:grid}
 .tool{display:grid;grid-template-columns:190px minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px dashed var(--line)}
 .tool:last-child{border-bottom:0}
 .tool .k{font-weight:700;font-size:15px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{font-size:14px;padding:3px 12px;border:1.5px solid var(--ink);background:var(--card)}
+.chip{font-size:13.5px;font-weight:600;padding:3px 10px;border-radius:6px;color:#2a2a2a}
 .chip.main{background:var(--black);color:var(--pink);border-color:var(--black)}
 .sub{color:var(--muted);font-size:14px;margin-top:8px}
 footer{padding:0 0 60px;color:var(--muted);font-size:13.5px}
-@media(max-width:640px){.head{grid-template-columns:minmax(0,1fr) 44px;gap:12px}.meta{grid-column:1;grid-row:2}.tog{grid-column:2;grid-row:1}.tool{grid-template-columns:1fr;gap:6px}}
+@media(max-width:640px){.head{grid-template-columns:minmax(0,1fr) 44px;gap:12px}.meta{grid-column:1;grid-row:2}.tog{grid-column:2;grid-row:1}.tool,.row{grid-template-columns:1fr;gap:6px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 @media print{.ctl,.tog{display:none}.body{grid-template-rows:1fr}.pad,.pad>*{opacity:1;transform:none}}
 </style>
@@ -127,27 +135,24 @@ footer{padding:0 0 60px;color:var(--muted);font-size:13.5px}
   </div>
   </div></div></div>
 </section>
+<section class="ch" id="career">
+  <button class="head" aria-expanded="false" aria-controls="career-body">
+    <span class="tag"><span class="no">04</span><span class="t">경력</span></span>
+    <span class="meta"><span class="en">EXPERIENCE</span><span class="sum">에이플랜 컴퍼니 · KALABIKA · 힙노시스 테라피</span></span>
+    <span class="tog" aria-hidden="true"><i></i><i></i></span>
+  </button>
+  <div class="body" id="career-body" role="region"><div class="inner"><div class="pad">
+<div class="job"><div class="jh"><h4>테크니컬 디자이너 <span>· 에이플랜 컴퍼니</span></h4><span class="d">2026.03 — 2026.12</span></div><ul><li>공연 · 미디어아트 프로젝트의 관객 체험 설계 및 인터랙티브 시스템 구축</li><li>센서(Orbbec) · TouchDesigner · Unreal Engine · MadMapper 연동 실시간 프로젝션 시스템 설계</li><li>기획 의도를 블루프린트 로직으로 구현하는 테크니컬 브릿지 역할</li></ul></div><div class="job"><div class="jh"><h4>3D 그래픽 디자이너 <span>· KALABIKA</span> <em>(@kalabika)</em></h4><span class="d">2025.03 — 2025.12</span></div><ul><li>K-pop 아티스트 대상 3D 비주얼 콘텐츠 제작 (리릭비디오, 홍보 영상, 3D 비주얼 등)</li><li>Blender → Unreal Engine → Premiere Pro 풀 파이프라인 단독 설계 및 제작</li><li>코스모시, 비비업(VVUP), 뉴비트 등 다수 아티스트 협업</li></ul></div><div class="job"><div class="jh"><h4>3D 그래픽 디자이너 · VJ <span>· 힙노시스 테라피</span> <em>(@hypnosistherapy_)</em></h4><span class="d">2024.01 — 2025.06</span></div><ul><li>전자음악 그룹 힙노시스 테라피 3D 비주얼 콘텐츠 제작 전반 담당</li><li>무대영상, 3D 비주얼, 모션그래픽, 뮤직비디오 등 다양한 출력 경험</li><li>국내외 라이브 공연 실시간 VJing 수행 (서울 · 독일 베를린 · 스페인 바르셀로나 · 영국)</li></ul></div>
+  </div></div></div>
+</section>
 <section class="ch" id="tools">
   <button class="head" aria-expanded="false" aria-controls="tools-body">
-    <span class="tag"><span class="no">04</span><span class="t">사용 프로그램</span></span>
-    <span class="meta"><span class="en">TOOLS</span><span class="sum">Unreal Engine · Blender · 3ds Max · TouchDesigner · AI</span></span>
+    <span class="tag"><span class="no">05</span><span class="t">기술 및 도구</span></span>
+    <span class="meta"><span class="en">SKILLS & TOOLS</span><span class="sum">Art Stack · Dev Stack · AI Stack</span></span>
     <span class="tog" aria-hidden="true"><i></i><i></i></span>
   </button>
   <div class="body" id="tools-body" role="region"><div class="inner"><div class="pad">
-<div class="tools">
-    <div class="tool"><div class="k">에셋 제작</div><div>
-      <div class="chips"><span class="chip main">Blender</span><span class="chip">3ds Max</span></div>
-      <div class="sub">모델링, 리깅, 애니메이션, 시뮬레이션</div></div></div>
-    <div class="tool"><div class="k">씬 구성 · 라이팅 · 렌더</div><div>
-      <div class="chips"><span class="chip main">Unreal Engine</span></div>
-      <div class="sub">라이팅, 머티리얼, DMX, Blueprint, Niagara, Cloth·Groom, Sequencer, MRQ</div></div></div>
-    <div class="tool"><div class="k">편집 · 합성</div><div>
-      <div class="chips"><span class="chip">Premiere Pro</span><span class="chip">After Effects</span></div></div></div>
-    <div class="tool"><div class="k">실시간 공연 · 공간 연출</div><div>
-      <div class="chips"><span class="chip">TouchDesigner</span><span class="chip">MadMapper</span></div></div></div>
-    <div class="tool"><div class="k">AI 툴</div><div>
-      <div class="chips"><span class="chip">Higgsfield</span><span class="chip">Claude</span><span class="chip">AI 텍스처링</span></div></div></div>
-  </div>
+<div class="stack"><h4>Art Stack</h4><div class="row"><span class="k">3D 모델링 · 리깅 · 시뮬레이션</span><span class="chips"><span class="chip" style="background:#bfe5d4">#Blender</span><span class="chip" style="background:#c8dcf6">#3dsMax</span></span></div><div class="row"><span class="k">영상 편집 · 이펙트 합성 · 마스터링</span><span class="chips"><span class="chip" style="background:#bfe5d4">#PremierePro</span><span class="chip" style="background:#f6cfc4">#AfterEffects</span></span></div></div><div class="stack"><h4>Dev Stack</h4><div class="row"><span class="k">리얼타임 엔진 · 인터랙티브 시스템</span><span class="chips"><span class="chip" style="background:#c8dcf6">#UnrealEngine5</span><span class="chip" style="background:#ecd6b0">#Blueprint</span><span class="chip" style="background:#cfe3b8">#NiagaraVFX</span><span class="chip" style="background:#cfe3b8">#Groom</span></span></div><div class="row"><span class="k">사운드 인터랙티브</span><span class="chips"><span class="chip" style="background:#ecd6b0">#TouchDesigner</span><span class="chip" style="background:#dccff0">#OSC</span></span></div><div class="row"><span class="k">외부 기기 연동</span><span class="chips"><span class="chip" style="background:#c8dcf6">#MIDI</span><span class="chip" style="background:#c8dcf6">#Thrustmaster</span></span></div></div><div class="stack"><h4>AI Stack</h4><div class="row"><span class="k">AI 이미지 · 영상 생성</span><span class="chips"><span class="chip" style="background:#bfe5d4">#Midjourney</span><span class="chip" style="background:#c8dcf6">#Kling</span><span class="chip" style="background:#bfe5d4">#Gemini</span><span class="chip" style="background:#f6cde0">#ComfyUI</span></span></div><div class="row"><span class="k">AI 3D 모델링</span><span class="chips"><span class="chip" style="background:#ecd6b0">#MeshyAI</span></span></div><div class="row"><span class="k">AI 코딩</span><span class="chips"><span class="chip" style="background:#cfe3b8">#Claude</span></span></div><div class="row"><span class="k">AI 업스케일 · 보정</span><span class="chips"><span class="chip" style="background:#ecd6b0">#Topaz</span></span></div></div>
   </div></div></div>
 </section>
 </main>
